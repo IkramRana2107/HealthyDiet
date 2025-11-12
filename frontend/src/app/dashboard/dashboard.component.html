@@ -1,0 +1,13 @@
+<div>
+  <h2>Dashboard</h2>
+  <table border="1">
+    <tr><th>Name</th><th>Age</th><th>Weight</th><th>Calories</th><th>Food Suggestions</th></tr>
+    <tr *ngFor="let u of users">
+      <td>{{u.name}}</td>
+      <td>{{u.age}}</td>
+      <td>{{u.weight}}</td>
+      <td>{{u.calories}}</td>
+      <td>{{u.foodSuggestions.join(', ')}}</td>
+    </tr>
+  </table>
+</div>
